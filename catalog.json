@@ -78,6 +78,19 @@
       "preview": "https://raw.githubusercontent.com/yapfast/themes/b4bcbfb1b0d73ff59efd99cc58bf0c046d98a9d8/themes/eyeliner/previews/chat.webp",
       "light": false,
       "dark": true
+    },
+    {
+      "id": "io.github.tacticaldeux.system24",
+      "name": "System24",
+      "author": "MisterPotato19",
+      "repo": "https://github.com/TacticalDeux/system24",
+      "path": "",
+      "commit": "881bc314b6bb5edc72dbdb0a3239f86b8766ff94",
+      "sha256": "12837d2f1f04403f0210822009c8e720b25180a7929b8b02a28c70eab48a667a",
+      "description": "system24: square-panel TUI theme.",
+      "preview": "https://raw.githubusercontent.com/TacticalDeux/system24/d8a26123106458949c4d347a28d50b684374ebe0/previews/chat.webp",
+      "light": true,
+      "dark": true
     }
   ]
 }
