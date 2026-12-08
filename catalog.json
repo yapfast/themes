@@ -85,10 +85,10 @@
       "author": "lavinsky",
       "repo": "https://github.com/lavinsky/yap-tabs",
       "path": "",
-      "commit": "60bd60489727143b299944b2f237de857459349f",
-      "sha256": "04204682425d0cdfbd327dbb27bb1526b8065094c250d809bd9f4cac9a8d4458",
-      "description": "Yap with its server rail as vertical browser tabs: each server's icon and full name on a rounded pill, the one you're in lit in the accent. Needs the hybrid rail mode (yapfast/yapfast#606).",
-      "preview": "https://raw.githubusercontent.com/lavinsky/yap-tabs/60bd60489727143b299944b2f237de857459349f/previews/chat.webp",
+      "commit": "ed8cca961bd744616fe9c08838fcdd38e88e7f22",
+      "sha256": "1fb1a8275dc52fd5c3ae7b44c5ad84512a27fa8c59f8f69ba7fbd06f3d85deb4",
+      "description": "Yap with its server rail as vertical browser tabs: each server's icon and full name on a rounded pill, the one you're in lit in the accent. Options for the accent, the tabs' corners, size and width. Needs yapfast/yapfast#606.",
+      "preview": "https://raw.githubusercontent.com/lavinsky/yap-tabs/ed8cca961bd744616fe9c08838fcdd38e88e7f22/previews/chat.webp",
       "light": false,
       "dark": true
     }
