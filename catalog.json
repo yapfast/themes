@@ -78,6 +78,19 @@
       "preview": "https://raw.githubusercontent.com/yapfast/themes/b4bcbfb1b0d73ff59efd99cc58bf0c046d98a9d8/themes/eyeliner/previews/chat.webp",
       "light": false,
       "dark": true
+    },
+    {
+      "id": "io.github.lavinsky.yap-tabs",
+      "name": "Yap Tabs",
+      "author": "lavinsky",
+      "repo": "https://github.com/lavinsky/yap-tabs",
+      "path": "",
+      "commit": "ed8cca961bd744616fe9c08838fcdd38e88e7f22",
+      "sha256": "1fb1a8275dc52fd5c3ae7b44c5ad84512a27fa8c59f8f69ba7fbd06f3d85deb4",
+      "description": "Yap with its server rail as vertical browser tabs: each server's icon and full name on a rounded pill, the one you're in lit in the accent. Options for the accent, the tabs' corners, size and width. Needs yapfast/yapfast#606.",
+      "preview": "https://raw.githubusercontent.com/lavinsky/yap-tabs/ed8cca961bd744616fe9c08838fcdd38e88e7f22/previews/chat.webp",
+      "light": false,
+      "dark": true
     }
   ]
 }
