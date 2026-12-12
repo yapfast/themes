@@ -78,6 +78,19 @@
       "preview": "https://raw.githubusercontent.com/yapfast/themes/b4bcbfb1b0d73ff59efd99cc58bf0c046d98a9d8/themes/eyeliner/previews/chat.webp",
       "light": false,
       "dark": true
+    },
+    {
+      "id": "io.github.x6m-work.nightshade",
+      "name": "Nightshade",
+      "author": "X6M-Work",
+      "repo": "https://github.com/X6M-Work/nightshade",
+      "path": "",
+      "commit": "dff5b3ad9b3d2c7aeafeafbfab21029980bc2627",
+      "sha256": "52c3f8a28720ea4b706458343b75350f5d81f8cde1a24153d489c944f8625a12",
+      "description": "Deep obsidian black with crimson and royal violet accents: sleek dark glass popouts, subtle velvet glow, crisp contrast, and selectable Crimson/Violet balance, card messages, and auto-collapsing members.",
+      "preview": "https://raw.githubusercontent.com/X6M-Work/nightshade/dff5b3ad9b3d2c7aeafeafbfab21029980bc2627/previews/chat.webp",
+      "light": false,
+      "dark": true
     }
   ]
 }
