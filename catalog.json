@@ -78,6 +78,19 @@
       "preview": "https://raw.githubusercontent.com/yapfast/themes/b4bcbfb1b0d73ff59efd99cc58bf0c046d98a9d8/themes/eyeliner/previews/chat.webp",
       "light": false,
       "dark": true
+    },
+    {
+      "id": "io.github.marcentella.cybersigil",
+      "name": "Cybersigil",
+      "author": "Marcentella",
+      "repo": "https://github.com/Marcentella/yapfast-cybersigil",
+      "path": "",
+      "commit": "552505054f5415313c9627741beb11d8634c7d9e",
+      "sha256": "d6bb75b8fc40e73105e043719396f4bf323199aae94bba7bba9cd31d2c479af9",
+      "description": "Thorned cybersigil linework in bone ink on a black page, with glowing lilac lilies, blackletter names and faint mirrored handwriting. Two sound sets: a cathedral choir or a broken one. Dark only.",
+      "preview": "https://raw.githubusercontent.com/Marcentella/yapfast-cybersigil/552505054f5415313c9627741beb11d8634c7d9e/previews/chat.webp",
+      "light": false,
+      "dark": true
     }
   ]
 }
